@@ -57,7 +57,7 @@ namespace darts
             Player player = new Player
             {
                 id = 0,
-                name = "Barta Ádám",
+                name = "",
                 birth_date = "",
                 world_ch_won = 0,
                 profile_url = "",
