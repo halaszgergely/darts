@@ -5,10 +5,19 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:darts"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Darts feladat" Height="600" Width="1200">
     <Grid>
         <Grid.ColumnDefinitions>
-            
-        </Grid.ColumnDefinitions>        
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <DataGrid Grid.Column="1" x:Name="DataGrid"/>
+        <StackPanel Grid.Column="0">
+            <Image x:Name="kep" Height="200" Width="200"/>
+            <Label x:Name="nev" Content="Név"/>
+            <Label Content="Világbajnoki győzelmek"/>
+            <Button x:Name="hozzaadas" Content="Saját magam hozzáadása" Click="hozzaadas_click"/>
+            <TextBox x:Name="gyozelmek"/>
+        </StackPanel>
     </Grid>
 </Window>
